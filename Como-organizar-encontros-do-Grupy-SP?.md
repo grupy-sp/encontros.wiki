@@ -38,6 +38,8 @@ Lightning-talks: 5 minutos.
 
 O Coffee-break não é obrigatório, mas se o local oferecer e houver disponibilidade, melhor ainda. Senão é possível avaliar com empresas sobre o patrocínio.
 
+**Dicas**
+
 Geralmente dê preferência a locais de fácil acesso, principalmente pelo metrô.
 
 Durante a semana, os horários mais indicados são as 19h as 22h. Aos sábados, das 9h as 12h.
@@ -50,5 +52,5 @@ Geralmente é um encontro informal bate papo, tipo #horaextra para conhecer nova
 
 Se o local tiver televisor com entrada para notebooks, é possível fazer uma rodada de lightning talks. Não indico para palestras pois o barulho poderá atrapalhar.
 
-De resto, conte com nossa ajuda (Eric e Diego) e nos vemos lá!
+**De resto, conte com nossa ajuda (Eric e Diego) e nos vemos lá!**
 
