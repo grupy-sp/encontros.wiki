@@ -14,15 +14,22 @@ Encontrar um lugar para ser realizado o encontro, marcar a data, horário e divu
 
 Deixe a sua imaginação rolar, não há qualquer tipo de restrição. Nossos últimos encontros foram aos sábados devido a disponibilidade tanto dos organizadores quanto dos participantes ser maior, mas isso não é regra.
 
+Geralmente acontece um encontro por mês, mas se houver mais, melhor ainda.
+
 ### Como organizar um encontro no formado de palestras?
 
 Primeiramente é necessário encontrar um local onde haja projetor ou televisão para a exibição das transparências/slides. Depois é aberto o chamado para palestras, geralmente utilizamos a ferramenta do [Call4paperz](http://call4paperz.com/) ou [Speakerfight](http://speakerfight.com/). Basta criar o evento e fazer as chamadas nessas duas ferramentas.
 
-Ou se preferir, poderá fazer o evento com palestrantes convidados.
+Ou se preferir, poderá ser feito a inscrição pelo Google Forms. Há também a possibilidade de fazer o evento com palestrantes convidados.
 
 O Coffee-break não é obrigatório, mas se o local oferecer e houver disponibilidade, melhor ainda. Senão é possível avaliar com empresas sobre o patrocínio.
 
+Geralmente dê preferência a locais de fácil acesso, principalmente pelo metrô.
+
+Durante a semana, os horários mais indicados são as 19h as 22h. Aos sábados, das 9h as 12h.
+
+Assim como qualquer evento gratuito, infelizmente há a desistência frequente da quantidade total de inscritos, uma proporção de 70%. Se o local cabem 40 pessoas, abra 75 vagas. O local cabem 100 pessoas, abra 150 vagas. E assim por diante.
 
 
-
+De resto, conte com nossa ajuda (Eric e Diego) e nos vemos lá!
 
