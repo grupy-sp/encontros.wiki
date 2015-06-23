@@ -1,0 +1,28 @@
+## Muito obrigado pelo seu interesse em organizar encontros do Grupy-SP.
+
+Para organizar encontros do Grupy-SP é necessário apenas de um espaço, com a capacidade mínima para 10 pessoas. 
+
+Os encontros não são restritos apenas a faculdades ou empresas, podem ser feitos em bares, praças e locais públicos, basta alinhar o intuito/formato do evento ao local.
+
+Atualmente os encontros estão sendo organizados e divulgados pelo Meetup ([http://www.meetup.com/pt/Grupy-SP/](http://www.meetup.com/pt/Grupy-SP/)), com o Eric Hideki ([eric8197@gmail.com](mailto:eric8197@gmail.com)) e Diego Garcia ([drgarcia1986@gmail.com](mailto:drgarcia1986@gmail.com)) como coordenadores, além também da lista de discussão do grupo no Google Groups ([https://groups.google.com/forum/#!forum/grupy-sp](https://groups.google.com/forum/#!forum/grupy-sp)).
+
+### O que é necessário para organizar um encontro?
+
+Encontrar um lugar para ser realizado o encontro, marcar a data, horário e divulgar. A divulgação deve ser feita na lista de discussão. Quanto a divulgação no Meetup, tanto eu (Eric) quanto Diego nos comprometemos ajudar no que for necessário para auxiliar na organização e publicação no Meetup.
+
+### Qual data/horário podem ser feito os encontros?
+
+Deixe a sua imaginação rolar, não há qualquer tipo de restrição. Nossos últimos encontros foram aos sábados devido a disponibilidade tanto dos organizadores quanto dos participantes ser maior, mas isso não é regra.
+
+### Como organizar um encontro no formado de palestras?
+
+Primeiramente é necessário encontrar um local onde haja projetor ou televisão para a exibição das transparências/slides. Depois é aberto o chamado para palestras, geralmente utilizamos a ferramenta do [Call4paperz](http://call4paperz.com/) ou [Speakerfight](http://speakerfight.com/). Basta criar o evento e fazer as chamadas nessas duas ferramentas.
+
+Ou se preferir, poderá fazer o evento com palestrantes convidados.
+
+O Coffee-break não é obrigatório, mas se o local oferecer e houver disponibilidade, melhor ainda. Senão é possível avaliar com empresas sobre o patrocínio.
+
+
+
+
+
